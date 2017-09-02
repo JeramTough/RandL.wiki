@@ -47,4 +47,4 @@ $ java -jar target/RandL-1.0.jar
 
 # 接口文档：
 
-[点击查看Wiki](https://github.com/JeramTough/RandL/wiki "Wiki")
+点击右边导航继续查看接口文档&rarr;
