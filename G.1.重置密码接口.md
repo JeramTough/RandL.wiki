@@ -1,7 +1,7 @@
     
 **简要描述：** 
 
-- 普通用户注册接口
+- 用户通过手机或者邮箱重置密码
 
 **请求URL：** 
 - ` http://localhost:8666/randl/reset/password `
