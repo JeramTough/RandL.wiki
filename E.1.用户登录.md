@@ -1,7 +1,7 @@
     
 **简要描述：** 
 
-- 普通用户注册接口
+- 用户登录接口
 
 **请求URL：** 
 - ` http://localhost:8666/randl/login/users `
