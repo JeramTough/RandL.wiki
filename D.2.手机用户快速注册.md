@@ -1,7 +1,7 @@
     
 **简要描述：** 
 
-- 普通用户注册接口
+- 通过手机号码快速注册账号
 
 **请求URL：** 
 - ` http://localhost:8666/randl/register/phoneUsers `
