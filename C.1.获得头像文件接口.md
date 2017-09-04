@@ -1,7 +1,7 @@
     
 **简要描述：** 
 
-- 用户注册接口
+- 痛过接口获取用户头像
 
 **请求URL：** 
 - ` http://127.0.0.1:8666/randl/surfaceImage?name=default.jpg `
