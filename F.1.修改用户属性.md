@@ -1,7 +1,7 @@
     
 **简要描述：** 
 
-- 普通用户注册接口
+- 修改用户的帐号名，密码等信息 
 
 **请求URL：** 
 - ` http://localhost:8080/randl/register/users `
