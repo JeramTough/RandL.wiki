@@ -4,7 +4,7 @@
 - .验证图片验证码的正确性
 
 **请求URL：** 
-- ` http://127.0.0.1:8666/randl/checkCaptcha ?text=abcd`
+- ` http://127.0.0.1:8666/randl/checkCaptcha?text=abcd`
   
 **请求方式：**
 - GET
