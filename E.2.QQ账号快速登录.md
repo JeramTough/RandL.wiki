@@ -1,5 +1,5 @@
 **第一步** 
-到qq互联官网申请应用接入https://connect.qq.com/intro/login
+到qq互联官网申请应用接入https://connect.qq.com/intro/login 
 
 **第二步** 
 
