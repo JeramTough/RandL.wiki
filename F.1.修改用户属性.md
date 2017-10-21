@@ -4,7 +4,7 @@
 - 修改用户的帐号名，密码等信息 
 
 **请求URL：** 
-- ` http://localhost:8080/randl/register/users `
+- ` http://localhost:8080/randl/user/properties `
   
 **请求方式：**
 - POST
