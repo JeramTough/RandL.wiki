@@ -33,7 +33,7 @@ MySQL 5.3+
 
 ##### 1.下载jar
 ```
-/RandL/target/RandL-1.0.jar
+/RandL/project/RandL-*.jar
 ```
 ##### 2.运行jar
 
