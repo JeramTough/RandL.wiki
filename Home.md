@@ -38,7 +38,7 @@ MySQL 5.3+
 ##### 2.运行jar
 
 ```
-$ java -jar target/RandL-1.0.jar
+$ java -jar project/RandL-1.0.jar
 ```
 
 
